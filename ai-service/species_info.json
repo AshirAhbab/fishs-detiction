@@ -1,0 +1,54 @@
+{
+  "bele": {
+    "english": "Bele",
+    "bengali": "বেলে মাছ",
+    "scientific": "Glossogobius giuris (Tank Goby)",
+    "habitat": "Freshwater canals, rivers, estuaries, and beels across Bangladesh.",
+    "features": [
+      "Elongated cylindrical body with a flat/depressed head.",
+      "Large mouth with protruding lower jaw and mottled brownish spots.",
+      "Pelvic fins united forming a sucking disc on riverbeds.",
+      "Benthic predator camouflaging against sandy or muddy substrates."
+    ],
+    "key_features_summary": "Elongated body, flat/depressed head, large mouth, mottled brownish spots."
+  },
+  "chela": {
+    "english": "Chela",
+    "bengali": "চেলা মাছ",
+    "scientific": "Salmophasia phulo / Chela cachius (Silver Hatchet Chela)",
+    "habitat": "Surface waters of ponds, rivers, and seasonal wetlands.",
+    "features": [
+      "Small, compressed silvery body with a razor-sharp ventral keel.",
+      "Upturned oblique mouth adapted for surface feeding on insects.",
+      "Pectoral fins elongated and positioned low on the body.",
+      "Forms active surface-dwelling schools in freshwater streams."
+    ],
+    "key_features_summary": "Small silvery body, razor-sharp ventral keel, upturned mouth, surface feeder."
+  },
+  "guchi": {
+    "english": "Guchi",
+    "bengali": "গুচি বাইম",
+    "scientific": "Macrognathus pancalus (Striped Spiny Eel)",
+    "habitat": "Muddy bottoms, weed beds, rivers, and flooded paddy fields.",
+    "features": [
+      "Slender eel-like cylindrical body with yellowish-green marbling.",
+      "Pointed fleshy snout for foraging in mud and sediment.",
+      "Row of short, sharp dorsal spines preceding soft dorsal fin.",
+      "Nocturnal bottom dweller that burrows in mud during dry seasons."
+    ],
+    "key_features_summary": "Slender eel-like cylindrical body, pointed fleshy snout, short dorsal spines."
+  },
+  "shorputi": {
+    "english": "Shorputi",
+    "bengali": "সরপুঁটি",
+    "scientific": "Puntius sophore / Systomus sarana (Pool Barb / Olive Barb)",
+    "habitat": "Rivers, canals, beels, ponds, and floodplains in Bangladesh.",
+    "features": [
+      "Small, deep-bodied and silver-colored.",
+      "Scales are shiny with a metallic luster.",
+      "Fins are usually transparent to pale orange.",
+      "Common and widely found freshwater fish in Bangladesh."
+    ],
+    "key_features_summary": "Small, deep-bodied and silver-colored with shiny metallic scales and pale orange fins."
+  }
+}
