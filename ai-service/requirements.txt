@@ -1,9 +1,10 @@
-# Python AI Service Dependencies
-fastapi>=0.110.0
-uvicorn[standard]>=0.28.0
-python-multipart>=0.0.9
+# Python AI Service & Hugging Face Gradio Space Dependencies
+gradio>=5.0.0
 torch>=2.0.0
 torchvision>=0.15.0
 pillow>=10.0.0
 numpy>=1.24.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+python-multipart>=0.0.9
 pydantic>=2.6.0
